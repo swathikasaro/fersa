@@ -1,0 +1,213 @@
+.confirmation-screen {
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 600px;
+  background: var(--card-bg);
+  border-radius: 1rem;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  padding: 1.25rem;
+}
+
+.status-pill-container {
+  margin-bottom: 1rem;
+}
+
+.status-pill {
+  display: inline-block;
+  background: #e0f2fe; /* Light blue */
+  color: #0284c7; /* Darker blue text */
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.inner-white-box {
+  background: var(--bg-card); /* White */
+  border-radius: 0.75rem;
+  border: 1px solid var(--border);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.planned-actions-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.action-description {
+  font-size: 0.875rem;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+}
+
+.action-description strong {
+  font-weight: 600;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.lines-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.lines-table th {
+  text-align: left;
+  padding: 0.5rem 0;
+  color: var(--text-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--border);
+}
+
+.lines-table td {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-main);
+}
+
+.lines-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.lines-table .action-link {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.total-summary {
+  margin-top: 1rem;
+  font-size: 0.8125rem;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.actions-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.action-btn {
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.action-btn.confirm {
+  background: var(--text-main);
+  color: var(--bg-dark); /* Dark button, light text, or vice versa if needed */
+  border: 1px solid var(--text-main);
+}
+.action-btn.confirm:hover {
+  background: #334155;
+}
+
+.action-btn.cancel {
+  background: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--border);
+}
+
+.action-btn.cancel:hover {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.error-banner {
+  padding: 0.75rem;
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.qty-input {
+  width: 50px;
+  padding: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.25rem;
+  background: var(--bg-card);
+  color: var(--text-main);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.qty-input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.qty-input:disabled {
+  opacity: 0.5;
+  background: transparent;
+}
+
+.lines-table tr.dimmed td {
+  opacity: 0.4;
+}
+
+.lines-table tr.dimmed .action-link {
+  color: var(--text-muted);
+}
+.confirmation-screen.review-mode .inner-white-box {
+  padding: 2.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.review-question {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  max-width: 500px;
+}
+
+.review-actions {
+  display: flex;
+  gap: 1.5rem;
+  width: 100%;
+  justify-content: center;
+}
+
+.action-btn.large {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 220px;
+  justify-content: center;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  margin-top: 1rem;
+}
+
+.back-link:hover {
+  color: var(--primary);
+}

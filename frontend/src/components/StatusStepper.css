@@ -1,0 +1,48 @@
+.status-stepper {
+  display: flex;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #f8f9fa;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+  align-items: center;
+}
+
+.stepper-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+  font-size: 0.65rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: all 0.3s ease;
+}
+
+.stepper-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.stepper-item.active {
+  color: var(--primary);
+}
+
+.stepper-item.active .stepper-dot {
+  background: var(--primary);
+  box-shadow: 0 0 8px var(--primary);
+  border-color: transparent;
+}
+
+.stepper-item.completed {
+  color: var(--primary);
+}
+
+.stepper-item.completed .stepper-dot {
+  background: var(--primary);
+  border-color: var(--primary);
+}
