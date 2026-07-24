@@ -1,0 +1,49 @@
+# Environments
+.env
+.env.local
+.venv
+venv/
+fenv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+
+# Database / Storage
+*.db
+*.sqlite3
+fersa.db
+backend/data/
+backend/chromadb/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+uvicorn.log
+
+# Mock Data
+backend/mock_data/*.json
+
+# Documentation
+docs/
+
+# Agent States
+data/states/*.json
